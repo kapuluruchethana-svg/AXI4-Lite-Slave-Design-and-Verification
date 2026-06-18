@@ -40,7 +40,7 @@ The design was verified using a custom Verilog testbench. Multiple test cases we
 
 ## Results
 
-Simulation results confirmed successful AXI4-Lite read/write transactions and correct byte-level updates using WSTRB signals.
+Simulation results confirmed successful AXI4-Lite read/write transactions and correct byte-level updates using WSTRB signals. 
 
 ## Author
 
